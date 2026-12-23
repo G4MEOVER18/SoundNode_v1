@@ -1,8 +1,13 @@
 # SoundNode v1 (ESP32 / ESP-IDF)
 
+> ***The First Echo.***
+
 This repository contains the **SoundNode v1** ESP-IDF project, structured for GitHub and Windows-friendly paths.
 
 ## Layout
+
+> *The Origin of Resonance.*
+
 - `firmware/esp-idf/soundnodev1/` – ESP-IDF project (sources + components)
 - `tools/` – helper scripts (Windows)
 - `docs/` – overview + diagrams + key module map
@@ -24,3 +29,7 @@ It is safe to regenerate with `idf.py build`.
 ## Kontakt
 
 **Entwickler:** Yanis Ameseder · **E-Mail:** [g4me.over.18@gmail.com](mailto:g4me.over.18@gmail.com)
+
+---
+
+<p align="center"><em>Where the Machine Found Its Voice.</em></p>
